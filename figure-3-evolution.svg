@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="285" viewBox="0 0 1100 285" role="img" aria-labelledby="title description">
+<title id="title">Seven institutional states from administrative assistance to conditional political agency</title>
+<desc id="description">The seven states are back-office assistance, rule execution, limited discretion, informational dependence, de facto control, legal recognition, and conditional political agency. The blue arrow marks the threshold of de facto control. The final two arrows are dashed to mark additional conditions.</desc>
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path fill="#495E71" d="M0 0L10 5L0 10Z"/></marker>
+<marker id="accent-arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path fill="#205F86" d="M0 0L10 5L0 10Z"/></marker>
+</defs>
+<rect width="1100" height="285" fill="white"/>
+<rect x="22" y="21" width="231" height="92" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
+<text x="137.5" y="61.05" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="middle">1 Back-office</text>
+<text x="137.5" y="89.05" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="middle">assistance</text>
+<rect x="297" y="21" width="231" height="92" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
+<text x="412.5" y="75.05" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="middle">2 Rule execution</text>
+<rect x="572" y="21" width="231" height="92" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
+<text x="687.5" y="75.05" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="middle">3 Limited discretion</text>
+<rect x="847" y="21" width="231" height="92" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
+<text x="962.5" y="61.05" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="middle">4 Informational</text>
+<text x="962.5" y="89.05" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="middle">dependence</text>
+<rect x="847" y="168" width="231" height="92" rx="9" fill="#DEEDF6" stroke="#205F86" stroke-width="2"/>
+<text x="962.5" y="222.05" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">5 De facto control</text>
+<rect x="572" y="168" width="231" height="92" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
+<text x="687.5" y="222.05" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="middle">6 Legal recognition</text>
+<rect x="297" y="168" width="231" height="92" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
+<text x="412.5" y="208.05" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="middle">7 Conditional</text>
+<text x="412.5" y="236.05" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="middle">political agency</text>
+<path d="M259 67L290 67" fill="none" stroke="#495E71" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M534 67L565 67" fill="none" stroke="#495E71" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M809 67L840 67" fill="none" stroke="#495E71" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M962.5 119L962.5 161" fill="none" stroke="#205F86" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#accent-arrow)"/>
+<path d="M841 214L810 214" fill="none" stroke="#495E71" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+<path d="M566 214L535 214" fill="none" stroke="#495E71" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+</svg>

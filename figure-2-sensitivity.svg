@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="637" viewBox="0 0 1100 637" role="img" aria-labelledby="title description">
+<title id="title">Sensitivity of direct administrative costs to labor time savings and additional expenditure</title>
+<desc id="description">The horizontal axis is the share of baseline labor hours saved. The vertical axis is additional direct costs as a share of baseline direct administrative costs. The break-even line is k = 0.65pr. Below it, net savings are positive. The four marked points, in order of labor hours saved, are AI-assisted, highly automated, AGI-led, and ASI-led administration.</desc>
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path fill="#495E71" d="M0 0L10 5L0 10Z"/></marker>
+<marker id="accent-arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path fill="#205F86" d="M0 0L10 5L0 10Z"/></marker>
+</defs>
+<rect width="1100" height="637" fill="white"/>
+<polygon points="89,546 1050,66 89,66" fill="#F6F0ED"/>
+<polygon points="89,546 1050,66 1050,546" fill="#EDF5F9"/>
+<path d="M89 66L89 546" fill="none" stroke="#CCD7DF" stroke-width="1" stroke-linejoin="round"/>
+<text x="89" y="575" fill="#495E71" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle">0%</text>
+<path d="M281.2 66L281.2 546" fill="none" stroke="#CCD7DF" stroke-width="1" stroke-linejoin="round"/>
+<text x="281.2" y="575" fill="#495E71" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle">20%</text>
+<path d="M473.4 66L473.4 546" fill="none" stroke="#CCD7DF" stroke-width="1" stroke-linejoin="round"/>
+<text x="473.4" y="575" fill="#495E71" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle">40%</text>
+<path d="M665.6 66L665.6 546" fill="none" stroke="#CCD7DF" stroke-width="1" stroke-linejoin="round"/>
+<text x="665.6" y="575" fill="#495E71" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle">60%</text>
+<path d="M857.8 66L857.8 546" fill="none" stroke="#CCD7DF" stroke-width="1" stroke-linejoin="round"/>
+<text x="857.8" y="575" fill="#495E71" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle">80%</text>
+<path d="M1050 66L1050 546" fill="none" stroke="#CCD7DF" stroke-width="1" stroke-linejoin="round"/>
+<text x="1050" y="575" fill="#495E71" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle">100%</text>
+<path d="M89 546L1050 546" fill="none" stroke="#CCD7DF" stroke-width="1" stroke-linejoin="round"/>
+<text x="76" y="553" fill="#495E71" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="end">0%</text>
+<path d="M89 472.154L1050 472.154" fill="none" stroke="#CCD7DF" stroke-width="1" stroke-linejoin="round"/>
+<text x="76" y="479.154" fill="#495E71" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="end">10%</text>
+<path d="M89 398.308L1050 398.308" fill="none" stroke="#CCD7DF" stroke-width="1" stroke-linejoin="round"/>
+<text x="76" y="405.308" fill="#495E71" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="end">20%</text>
+<path d="M89 324.462L1050 324.462" fill="none" stroke="#CCD7DF" stroke-width="1" stroke-linejoin="round"/>
+<text x="76" y="331.462" fill="#495E71" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="end">30%</text>
+<path d="M89 250.615L1050 250.615" fill="none" stroke="#CCD7DF" stroke-width="1" stroke-linejoin="round"/>
+<text x="76" y="257.615" fill="#495E71" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="end">40%</text>
+<path d="M89 176.769L1050 176.769" fill="none" stroke="#CCD7DF" stroke-width="1" stroke-linejoin="round"/>
+<text x="76" y="183.769" fill="#495E71" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="end">50%</text>
+<path d="M89 102.923L1050 102.923" fill="none" stroke="#CCD7DF" stroke-width="1" stroke-linejoin="round"/>
+<text x="76" y="109.923" fill="#495E71" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="end">60%</text>
+<path d="M89 398.308L754.308 66" fill="none" stroke="#AABDC9" stroke-width="1" stroke-linejoin="round"/>
+<path d="M89 472.154L902.154 66" fill="none" stroke="#AABDC9" stroke-width="1" stroke-linejoin="round"/>
+<path d="M89 546L1050 66" fill="none" stroke="#205F86" stroke-width="3" stroke-linejoin="round"/>
+<path d="M236.846 546L1050 139.846" fill="none" stroke="#AABDC9" stroke-width="1" stroke-linejoin="round"/>
+<path d="M384.692 546L1050 213.692" fill="none" stroke="#AABDC9" stroke-width="1" stroke-linejoin="round"/>
+<path d="M532.538 546L1050 287.538" fill="none" stroke="#AABDC9" stroke-width="1" stroke-linejoin="round"/>
+<path d="M89 546L89 66L1050 66L1050 546L89 546" fill="none" stroke="#495E71" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="89" y="38" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start">Additional direct cost rate k</text>
+<text x="569.5" y="615" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle">Share of baseline labor hours saved pr</text>
+<text x="204.32" y="162" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start">Net additional cost</text>
+<text x="809.75" y="464.769" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start">Net savings</text>
+<text x="636.77" y="309.692" fill="#205F86" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start">Break-even k = 0.65pr</text>
+<circle cx="149.062" cy="523.846" r="7.5" fill="#205F86" stroke="white" stroke-width="2"/>
+<text x="162.062" y="530.846" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">AI-assisted</text>
+<circle cx="379.703" cy="494.308" r="7.5" fill="#205F86" stroke="white" stroke-width="2"/>
+<text x="392.703" y="488.308" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">Highly automated</text>
+<circle cx="665.6" cy="435.231" r="7.5" fill="#205F86" stroke="white" stroke-width="2"/>
+<text x="678.6" y="429.231" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">AGI-led</text>
+<circle cx="910.655" cy="346.615" r="7.5" fill="#205F86" stroke="white" stroke-width="2"/>
+<text x="923.655" y="340.615" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">ASI-led</text>
+</svg>
