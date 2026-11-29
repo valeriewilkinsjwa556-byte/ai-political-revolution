@@ -1,44 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="388" viewBox="0 0 1100 388" role="img" aria-labelledby="title description">
-<title id="title">Changes in the governing agent and mechanisms of competitive delegation</title>
-<desc id="description">Improved administrative tools lead through stronger state capacity to interstate competition. Artificial agents exercising substantive discretion may eliminate some motives for corruption and release administrative resources. Both pathways support gradual expansion of delegation. A dashed arrow marks a possible shift in effective control, followed by a reassessment of fairness and legitimacy.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="737" viewBox="0 0 900 737" role="img" aria-labelledby="title description">
+<title id="title">Anticorruption gains, AI adoption, and the transition to de facto control</title>
+<desc id="description">Improved administrative tools can increase efficiency and state capacity, creating competitive pressure to accelerate delegation. Artificial agents exercising substantive discretion may remove some motives for corruption. Verified anticorruption gains can expand active AI tool use (H6a) where agencies can redeploy resources or act on beneficiary support. The same gains can expand exercised binding discretion (H6b) where delegation is legally available, the model can handle relevant exceptions, and independent review and remedies are credible at baseline. In H6b, system decisions take effect in ordinary processing without a fresh independent determination. A separate, dashed transition to de facto control is conditional on reliable performance of critical functions, default effect of system judgments, and recurring failures of timely independent intervention or takeover. The transition is assessed by function and case-risk stratum.</desc>
 <defs>
 <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path fill="#495E71" d="M0 0L10 5L0 10Z"/></marker>
 <marker id="accent-arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path fill="#205F86" d="M0 0L10 5L0 10Z"/></marker>
 </defs>
-<rect width="1100" height="388" fill="white"/>
-<rect x="22" y="19" width="306" height="86" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
-<text x="175" y="56.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Improved tools for</text>
-<text x="175" y="83.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">administrative reasoning</text>
-<rect x="384" y="19" width="306" height="86" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
-<text x="537" y="56.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Higher efficiency and</text>
-<text x="537" y="83.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">stronger state capacity</text>
-<rect x="746" y="19" width="306" height="86" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
-<text x="899" y="56.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Interstate competitive</text>
-<text x="899" y="83.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">pressure</text>
-<rect x="22" y="151" width="306" height="86" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
-<text x="175" y="188.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Artificial agents exercise</text>
-<text x="175" y="215.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">substantive discretion</text>
-<rect x="384" y="151" width="306" height="86" rx="9" fill="#DEEDF6" stroke="#205F86" stroke-width="2"/>
-<text x="537" y="188.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle">Some motives for</text>
-<text x="537" y="215.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle">corruption may disappear</text>
-<rect x="746" y="151" width="306" height="86" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
-<text x="899" y="188.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Resources freed by reducing</text>
-<text x="899" y="215.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">corruption support expansion</text>
-<rect x="22" y="283" width="306" height="86" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
-<text x="175" y="320.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Reassess fairness</text>
-<text x="175" y="347.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">and legitimacy</text>
-<rect x="384" y="283" width="306" height="86" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
-<text x="537" y="320.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Effective control</text>
-<text x="537" y="347.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">may shift</text>
-<rect x="746" y="283" width="306" height="86" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
-<text x="899" y="320.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Gradual expansion of</text>
-<text x="899" y="347.2" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle">administrative delegation</text>
-<path d="M334 62L377 62" fill="none" stroke="#495E71" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M696 62L739 62" fill="none" stroke="#495E71" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M334 194L377 194" fill="none" stroke="#495E71" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M696 194L739 194" fill="none" stroke="#495E71" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M1058 62L1080 62L1080 326L1058 326" fill="none" stroke="#495E71" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M899 243L899 276" fill="none" stroke="#495E71" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M740 326L697 326" fill="none" stroke="#205F86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#accent-arrow)"/>
-<path d="M378 326L335 326" fill="none" stroke="#495E71" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect width="900" height="737" fill="white"/>
+<rect x="20" y="18" width="240" height="72" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
+<text x="140" y="48.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">Improved AI tools</text>
+<text x="140" y="73.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">for administration</text>
+<rect x="330" y="18" width="240" height="72" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
+<text x="450" y="48.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">Higher efficiency and</text>
+<text x="450" y="73.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">stronger state capacity</text>
+<rect x="640" y="18" width="240" height="72" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
+<text x="760" y="48.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">Interstate pressure to</text>
+<text x="760" y="73.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">accelerate delegation</text>
+<path d="M266 54L323 54" fill="none" stroke="#495E71" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M576 54L633 54" fill="none" stroke="#495E71" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="20" y="116" width="240" height="72" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
+<text x="140" y="146.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">Artificial agents exercise</text>
+<text x="140" y="171.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">substantive discretion</text>
+<rect x="330" y="116" width="240" height="72" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
+<text x="450" y="146.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">Some corruption</text>
+<text x="450" y="171.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">motives may disappear</text>
+<rect x="640" y="116" width="240" height="72" rx="9" fill="#DEEDF6" stroke="#205F86" stroke-width="2"/>
+<text x="760" y="146.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Verified anticorruption</text>
+<text x="760" y="171.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle">gains</text>
+<path d="M266 152L323 152" fill="none" stroke="#495E71" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M576 152L633 152" fill="none" stroke="#495E71" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M760 194L760 214L226 214L226 239" fill="none" stroke="#205F86" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#accent-arrow)"/>
+<path d="M674 214L674 239" fill="none" stroke="#205F86" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#accent-arrow)"/>
+<rect x="20" y="246" width="412" height="207" rx="9" fill="#EDF5F9" stroke="#205F86" stroke-width="2"/>
+<text x="226" y="280" fill="#205F86" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">H6a   Wider AI tool use</text>
+<text x="226" y="332.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">Agencies can redeploy resources</text>
+<text x="226" y="355.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">or act on beneficiary support</text>
+<path d="M41 392L411 392" fill="none" stroke="#CCD7DF" stroke-width="1" stroke-linejoin="round"/>
+<text x="226" y="416" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Active use widens in related workflows</text>
+<text x="226" y="438" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle">(existing decision rights may suffice)</text>
+<rect x="468" y="246" width="412" height="207" rx="9" fill="#EDF5F9" stroke="#205F86" stroke-width="2"/>
+<text x="674" y="280" fill="#205F86" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">H6b   Binding discretion expands</text>
+<text x="674" y="309.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">Delegation is legally available</text>
+<text x="674" y="332.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">The model can handle relevant exceptions</text>
+<text x="674" y="355.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">Independent review and remedies</text>
+<text x="674" y="378.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">are credible at baseline</text>
+<path d="M489 392L859 392" fill="none" stroke="#CCD7DF" stroke-width="1" stroke-linejoin="round"/>
+<text x="674" y="416" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle">System decisions take effect without</text>
+<text x="674" y="438" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle">a fresh independent determination</text>
+<path d="M20 475L880 475" fill="none" stroke="#CCD7DF" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="450" y="508" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle">Separate transition assessed by function and case risk</text>
+<rect x="20" y="530" width="222" height="106" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
+<text x="131" y="565" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">Stage 4</text>
+<text x="131" y="590" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">Dependence with</text>
+<text x="131" y="615" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle">independent control</text>
+<rect x="658" y="530" width="222" height="106" rx="9" fill="#DEEDF6" stroke="#205F86" stroke-width="2"/>
+<text x="769" y="577.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle">Stage 5</text>
+<text x="769" y="602.5" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle">De facto control</text>
+<path d="M249 553L651 553" fill="none" stroke="#205F86" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#accent-arrow)"/>
+<text x="450" y="578" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle">Reliable performance on critical functions</text>
+<text x="450" y="600" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle">System judgments take effect by default</text>
+<text x="450" y="622" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle">Repeated failures of timely independent</text>
+<text x="450" y="644" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle">intervention or takeover</text>
+<path d="M769 642L769 657" fill="none" stroke="#495E71" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="658" y="663" width="222" height="61" rx="9" fill="#F2F6F8" stroke="#CCD7DF" stroke-width="2"/>
+<text x="769" y="688.3" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Reassess fairness</text>
+<text x="769" y="711.3" fill="#223546" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">and legitimacy</text>
 </svg>
